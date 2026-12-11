@@ -1,0 +1,586 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2624" height="1462" viewBox="0 0 2624 1462">
+<defs>
+  <marker id="inherit" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="11" markerHeight="11" orient="auto">
+    <path d="M 1 1 L 13 7 L 1 13 Z" fill="white" stroke="#1e293b" stroke-width="1.6"/>
+  </marker>
+  <marker id="assoc" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+    <path d="M 1 1 L 11 6 L 1 11" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  </marker>
+  <marker id="comp" viewBox="0 0 16 12" refX="1" refY="6" markerWidth="12" markerHeight="9" orient="auto">
+    <path d="M 1 6 L 8 1 L 15 6 L 8 11 Z" fill="#1e293b" stroke="#1e293b" stroke-width="1.2"/>
+  </marker>
+  <marker id="agg" viewBox="0 0 16 12" refX="1" refY="6" markerWidth="12" markerHeight="9" orient="auto">
+    <path d="M 1 6 L 8 1 L 15 6 L 8 11 Z" fill="white" stroke="#1e293b" stroke-width="1.5"/>
+  </marker>
+</defs>
+
+<rect width="2624" height="1462" fill="#FFFFFF"/>
+<rect x="0" y="0" width="2624" height="76" fill="#1F2A44"/>
+<text x="28" y="36" font-family="Segoe UI, Arial" font-size="24" font-weight="700" fill="#FFFFFF">Airline Reservation System — Simplified Beginner OOP UML Class Diagram</text>
+<text x="28" y="60" font-family="Segoe UI, Arial" font-size="13.5" fill="#C7D4EA">CSE 331s / 339s (Fall 26)  •  package javaproject  •  Abstract Classes, Interfaces (Comparable &amp; Payable), Generic Selection Sort, Checked Exceptions, 4-Page JavaFX GUI</text>
+
+<rect x="26" y="112" width="882" height="870" rx="10" fill="#F0F6FC" stroke="#2B6CB0" stroke-width="1.6"/>
+<text x="40" y="135" font-family="Segoe UI, Arial" font-size="14.5" font-weight="700" fill="#2B6CB0">1. Flights, Airlines &amp; Seats</text>
+<rect x="978" y="112" width="437" height="870" rx="10" fill="#F4F2FC" stroke="#5B4B9E" stroke-width="1.6"/>
+<text x="992" y="135" font-family="Segoe UI, Arial" font-size="14.5" font-weight="700" fill="#5B4B9E">2. Core System &amp; Bookings</text>
+<rect x="1485" y="112" width="1111" height="336" rx="10" fill="#FDF3F1" stroke="#B5382A" stroke-width="1.6"/>
+<text x="1499" y="135" font-family="Segoe UI, Arial" font-size="14.5" font-weight="700" fill="#B5382A">3. Checked Exceptions</text>
+<rect x="1485" y="494" width="1111" height="488" rx="10" fill="#EFF9F6" stroke="#1E7B64" stroke-width="1.6"/>
+<text x="1499" y="517" font-family="Segoe UI, Arial" font-size="14.5" font-weight="700" fill="#1E7B64">4. People &amp; Payments</text>
+<rect x="26" y="1030" width="2570" height="342" rx="10" fill="#FEF8EE" stroke="#A05E14" stroke-width="1.6"/>
+<text x="40" y="1053" font-family="Segoe UI, Arial" font-size="14.5" font-weight="700" fill="#A05E14">5. Beginner Multi-Page JavaFX GUI (4 Pages, Booking -&gt; Payment Redirect)</text>
+<g>
+  <path d="M 523 250 L 523 218" fill="none" stroke="#475569" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#inherit)"/>
+  <rect x="525" y="225" width="72" height="15" rx="3" fill="white" fill-opacity="0.95"/>
+  <text x="561" y="236" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="600" fill="#475569">implements</text>
+  <path d="M 523 500 L 523 480" fill="none" stroke="#2B6CB0" stroke-width="1.7" marker-end="url(#inherit)"/>
+  <path d="M 174 500 L 722 500" fill="none" stroke="#2B6CB0" stroke-width="1.7"/>
+  <path d="M 174 522 L 174 500" fill="none" stroke="#2B6CB0" stroke-width="1.7"/>
+  <path d="M 448 522 L 448 500" fill="none" stroke="#2B6CB0" stroke-width="1.7"/>
+  <path d="M 722 522 L 722 500" fill="none" stroke="#2B6CB0" stroke-width="1.7"/>
+  <path d="M 426 836 L 426 816" fill="none" stroke="#2B6CB0" stroke-width="1.7" marker-end="url(#inherit)"/>
+  <path d="M 170 836 L 682 836" fill="none" stroke="#2B6CB0" stroke-width="1.7"/>
+  <path d="M 170 858 L 170 836" fill="none" stroke="#2B6CB0" stroke-width="1.7"/>
+  <path d="M 426 858 L 426 836" fill="none" stroke="#2B6CB0" stroke-width="1.7"/>
+  <path d="M 682 858 L 682 836" fill="none" stroke="#2B6CB0" stroke-width="1.7"/>
+  <path d="M 296 208 L 386 208" fill="none" stroke="#2B6CB0" stroke-width="1.7" marker-start="url(#agg)" marker-end="url(#assoc)"/>
+  <rect x="310" y="190" width="65" height="15" rx="3" fill="white" fill-opacity="0.95"/>
+  <text x="342" y="201" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="600" fill="#2B6CB0">flights[]</text>
+  <text x="314" y="222" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#222">1</text>
+  <text x="376" y="222" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#222">*</text>
+  <path d="M 171 304 L 171 338" fill="none" stroke="#2B6CB0" stroke-width="1.7" marker-start="url(#agg)" marker-end="url(#assoc)"/>
+  <rect x="171" y="315" width="53" height="15" rx="3" fill="white" fill-opacity="0.95"/>
+  <text x="197" y="326" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="600" fill="#2B6CB0">fleet[]</text>
+  <text x="159" y="320" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#222">1</text>
+  <text x="159" y="333" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#222">*</text>
+  <path d="M 388 398 L 223 398" fill="none" stroke="#2B6CB0" stroke-width="1.7" marker-end="url(#assoc)"/>
+  <rect x="275" y="380" width="59" height="15" rx="3" fill="white" fill-opacity="0.95"/>
+  <text x="304" y="391" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="600" fill="#2B6CB0">aircraft</text>
+  <text x="376" y="412" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#222">*</text>
+  <text x="239" y="412" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#222">0..1</text>
+  <path d="M 658 456 L 886 456 L 886 740 L 553 740" fill="none" stroke="#2B6CB0" stroke-width="1.7" marker-start="url(#comp)" marker-end="url(#assoc)"/>
+  <rect x="812" y="637" width="72" height="15" rx="3" fill="white" fill-opacity="0.95"/>
+  <text x="848" y="648" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="600" fill="#2B6CB0">owns seats</text>
+  <text x="676" y="468" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#222">1</text>
+  <text x="573" y="732" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#222">1..*</text>
+  <path d="M 1971 264 L 1971 224" fill="none" stroke="#B5382A" stroke-width="1.7" marker-end="url(#inherit)"/>
+  <path d="M 1971 354 L 1971 332" fill="none" stroke="#B5382A" stroke-width="1.7" marker-end="url(#inherit)"/>
+  <path d="M 1616 354 L 2330 354" fill="none" stroke="#B5382A" stroke-width="1.7"/>
+  <path d="M 1616 378 L 1616 354" fill="none" stroke="#B5382A" stroke-width="1.7"/>
+  <path d="M 1856 378 L 1856 354" fill="none" stroke="#B5382A" stroke-width="1.7"/>
+  <path d="M 2096 378 L 2096 354" fill="none" stroke="#B5382A" stroke-width="1.7"/>
+  <path d="M 2330 378 L 2330 354" fill="none" stroke="#B5382A" stroke-width="1.7"/>
+  <path d="M 1723 692 L 1723 672" fill="none" stroke="#1E7B64" stroke-width="1.7" marker-end="url(#inherit)"/>
+  <path d="M 1623 692 L 1850 692" fill="none" stroke="#1E7B64" stroke-width="1.7"/>
+  <path d="M 1623 714 L 1623 692" fill="none" stroke="#1E7B64" stroke-width="1.7"/>
+  <path d="M 1850 714 L 1850 692" fill="none" stroke="#1E7B64" stroke-width="1.7"/>
+  <path d="M 2275 652 L 2275 618" fill="none" stroke="#1E7B64" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#inherit)"/>
+  <rect x="2277" y="626" width="72" height="15" rx="3" fill="white" fill-opacity="0.95"/>
+  <text x="2313" y="637" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="600" fill="#1E7B64">implements</text>
+  <path d="M 2275 838 L 2275 818" fill="none" stroke="#1E7B64" stroke-width="1.7" marker-end="url(#inherit)"/>
+  <path d="M 2121 838 L 2429 838" fill="none" stroke="#1E7B64" stroke-width="1.7"/>
+  <path d="M 2121 860 L 2121 838" fill="none" stroke="#1E7B64" stroke-width="1.7"/>
+  <path d="M 2429 860 L 2429 838" fill="none" stroke="#1E7B64" stroke-width="1.7"/>
+  <path d="M 1188 400 L 1188 454" fill="none" stroke="#5B4B9E" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#assoc)"/>
+  <rect x="1195" y="421" width="47" height="15" rx="3" fill="white" fill-opacity="0.95"/>
+  <text x="1218" y="432" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="600" fill="#5B4B9E">«uses»</text>
+  <path d="M 1352 400 L 1352 418 L 1393 418 L 1393 574 L 1211 574" fill="none" stroke="#5B4B9E" stroke-width="1.7" marker-start="url(#agg)" marker-end="url(#assoc)"/>
+  <rect x="1321" y="535" width="72" height="15" rx="3" fill="white" fill-opacity="0.95"/>
+  <text x="1357" y="546" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="600" fill="#5B4B9E">bookings[]</text>
+  <text x="1340" y="414" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#222">1</text>
+  <text x="1223" y="568" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#222">*</text>
+  <path d="M 1000 288 L 660 288" fill="none" stroke="#5B4B9E" stroke-width="1.7" marker-start="url(#agg)" marker-end="url(#assoc)"/>
+  <rect x="911" y="269" width="65" height="15" rx="3" fill="white" fill-opacity="0.95"/>
+  <text x="943" y="280" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="600" fill="#5B4B9E">flights[]</text>
+  <text x="984" y="302" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#222">1</text>
+  <text x="674" y="302" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#222">*</text>
+  <path d="M 1036 156 L 1036 94 L 171 94 L 171 154" fill="none" stroke="#5B4B9E" stroke-width="1.7" marker-start="url(#agg)" marker-end="url(#assoc)"/>
+  <rect x="549" y="78" width="72" height="15" rx="3" fill="white" fill-opacity="0.95"/>
+  <text x="585" y="89" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="600" fill="#5B4B9E">airlines[]</text>
+  <text x="1022" y="148" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#222">1</text>
+  <text x="183" y="148" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#222">*</text>
+  <path d="M 1370 297 L 1848 297" fill="none" stroke="#B5382A" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#assoc)"/>
+  <rect x="1421" y="278" width="59" height="15" rx="3" fill="white" fill-opacity="0.95"/>
+  <text x="1450" y="289" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="600" fill="#B5382A">«throws»</text>
+  <path d="M 1370 378 L 1455 378 L 1455 604 L 1610 604" fill="none" stroke="#5B4B9E" stroke-width="1.7" marker-start="url(#agg)" marker-end="url(#assoc)"/>
+  <rect x="1396" y="583" width="146" height="15" rx="3" fill="white" fill-opacity="0.95"/>
+  <text x="1469" y="594" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="600" fill="#5B4B9E">passengers[], agents[]</text>
+  <text x="1388" y="370" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#222">1</text>
+  <text x="1600" y="618" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#222">*</text>
+  <path d="M 1000 598 L 930 598 L 930 350 L 660 350" fill="none" stroke="#5B4B9E" stroke-width="1.7" marker-end="url(#assoc)"/>
+  <rect x="894" y="442" width="72" height="15" rx="3" fill="white" fill-opacity="0.95"/>
+  <text x="930" y="453" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="600" fill="#5B4B9E">flight (1)</text>
+  <text x="672" y="342" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#222">1</text>
+  <path d="M 1000 748 L 952 748 L 952 794 L 553 794" fill="none" stroke="#5B4B9E" stroke-width="1.7" marker-end="url(#assoc)"/>
+  <rect x="923" y="775" width="59" height="15" rx="3" fill="white" fill-opacity="0.95"/>
+  <text x="952" y="786" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="600" fill="#5B4B9E">seat (1)</text>
+  <text x="565" y="808" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#222">1</text>
+  <path d="M 1209 736 L 1469 736 L 1469 752 L 1503 752" fill="none" stroke="#1E7B64" stroke-width="1.7" marker-end="url(#assoc)"/>
+  <rect x="1437" y="733" width="65" height="15" rx="3" fill="white" fill-opacity="0.95"/>
+  <text x="1469" y="744" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="600" fill="#1E7B64">passenger</text>
+  <text x="1221" y="728" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#222">*</text>
+  <text x="1493" y="745" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#222">1</text>
+  <path d="M 1209 608 L 1435 608 L 1435 471 L 2106 471 L 2106 688 L 2122 688" fill="none" stroke="#1E7B64" stroke-width="1.7" marker-start="url(#comp)" marker-end="url(#assoc)"/>
+  <rect x="1741" y="454" width="127" height="15" rx="3" fill="white" fill-opacity="0.95"/>
+  <text x="1804" y="465" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="600" fill="#1E7B64">owns payment (0..1)</text>
+  <text x="1227" y="600" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#222">1</text>
+  <text x="2110" y="680" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#222">0..1</text>
+  <path d="M 240 1180 L 240 1142" fill="none" stroke="#A05E14" stroke-width="1.7" marker-end="url(#inherit)"/>
+  <path d="M 432 1210 L 470 1210 L 470 1187 L 1694 1187" fill="none" stroke="#A05E14" stroke-width="1.7" marker-start="url(#comp)"/>
+  <rect x="787" y="1169" width="84" height="15" rx="3" fill="white" fill-opacity="0.95"/>
+  <text x="829" y="1180" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="600" fill="#A05E14">owns 4 pages</text>
+  <text x="450" y="1202" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#222">1</text>
+  <path d="M 655 1187 L 655 1211" fill="none" stroke="#A05E14" stroke-width="1.7" marker-end="url(#assoc)"/>
+  <text x="667" y="1206" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#222">1</text>
+  <path d="M 1003 1187 L 1003 1211" fill="none" stroke="#A05E14" stroke-width="1.7" marker-end="url(#assoc)"/>
+  <text x="1015" y="1206" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#222">1</text>
+  <path d="M 1352 1187 L 1352 1211" fill="none" stroke="#A05E14" stroke-width="1.7" marker-end="url(#assoc)"/>
+  <text x="1364" y="1206" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#222">1</text>
+  <path d="M 1694 1187 L 1694 1211" fill="none" stroke="#A05E14" stroke-width="1.7" marker-end="url(#assoc)"/>
+  <text x="1706" y="1206" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#222">1</text>
+  <path d="M 1033 1295 L 1033 1309 L 1322 1309 L 1322 1297" fill="none" stroke="#16A34A" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#assoc)"/>
+  <rect x="1086" y="1310" width="183" height="15" rx="3" fill="white" fill-opacity="0.95"/>
+  <text x="1177" y="1321" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="600" fill="#16A34A">auto-redirects after booking</text>
+  <path d="M 412 1180 L 412 1004 L 960 1004 L 960 370 L 998 370" fill="none" stroke="#5B4B9E" stroke-width="1.7" marker-end="url(#assoc)"/>
+  <rect x="617" y="986" width="158" height="15" rx="3" fill="white" fill-opacity="0.95"/>
+  <text x="696" y="997" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="600" fill="#5B4B9E">uses 1 ReservationSystem</text>
+  <text x="986" y="362" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#222">1</text>
+</g>
+
+<g>
+  <rect x="402" y="150" width="243" height="66" rx="4" fill="#F1F5F9" stroke="#64748B" stroke-width="1.4"/>
+  <circle cx="417" cy="165" r="9" fill="#9B6DD7" stroke="#1e293b" stroke-width="1"/>
+  <text x="417" y="169" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">I</text>
+  <text x="432" y="169" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#0F172A">Comparable&lt;Flight&gt;</text>
+  <line x1="402" y1="180" x2="645" y2="180" stroke="#64748B" stroke-width="1"/>
+  <line x1="402" y1="188" x2="645" y2="188" stroke="#64748B" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="413" cy="199" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="421" y="203" font-family="Consolas, monospace" font-size="11" fill="#0F172A">compareTo(other: Flight): int</text>
+  <rect x="46" y="156" width="250" height="148" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="61" cy="171" r="9" fill="#77C377" stroke="#1e293b" stroke-width="1"/>
+  <text x="61" y="175" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">C</text>
+  <text x="76" y="175" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#0F172A">Airline</text>
+  <line x1="46" y1="186" x2="296" y2="186" stroke="#334155" stroke-width="1"/>
+  <rect x="54" y="193" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="65" y="201" font-family="Consolas, monospace" font-size="11" fill="#1E293B">name: String</text>
+  <rect x="54" y="209" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="65" y="217" font-family="Consolas, monospace" font-size="11" fill="#1E293B">code: String</text>
+  <rect x="54" y="225" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="65" y="233" font-family="Consolas, monospace" font-size="11" fill="#1E293B">flights: Flight[]</text>
+  <rect x="54" y="241" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="65" y="249" font-family="Consolas, monospace" font-size="11" fill="#1E293B">fleet: Aircraft[]</text>
+  <line x1="46" y1="260" x2="296" y2="260" stroke="#334155" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="57" cy="271" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="65" y="275" font-family="Consolas, monospace" font-size="11" fill="#0F172A">addFlight(f: Flight): void</text>
+  <circle cx="57" cy="287" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="65" y="291" font-family="Consolas, monospace" font-size="11" fill="#0F172A">addAircraft(a: Aircraft): void</text>
+  <rect x="46" y="340" width="175" height="116" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="61" cy="355" r="9" fill="#77C377" stroke="#1e293b" stroke-width="1"/>
+  <text x="61" y="359" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">C</text>
+  <text x="76" y="359" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#0F172A">Aircraft</text>
+  <line x1="46" y1="370" x2="221" y2="370" stroke="#334155" stroke-width="1"/>
+  <rect x="54" y="377" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="65" y="385" font-family="Consolas, monospace" font-size="11" fill="#1E293B">model: String</text>
+  <rect x="54" y="393" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="65" y="401" font-family="Consolas, monospace" font-size="11" fill="#1E293B">capacity: int</text>
+  <line x1="46" y1="412" x2="221" y2="412" stroke="#334155" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="57" cy="423" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="65" y="427" font-family="Consolas, monospace" font-size="11" fill="#0F172A">getModel(): String</text>
+  <circle cx="57" cy="439" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="65" y="443" font-family="Consolas, monospace" font-size="11" fill="#0F172A">getCapacity(): int</text>
+  <rect x="388" y="250" width="270" height="228" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="403" cy="265" r="9" fill="#4DA6FF" stroke="#1e293b" stroke-width="1"/>
+  <text x="403" y="269" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">A</text>
+  <text x="418" y="269" font-family="Segoe UI, Arial" font-size="13" font-weight="700" font-style="italic" fill="#0F172A">Flight</text>
+  <line x1="388" y1="280" x2="658" y2="280" stroke="#334155" stroke-width="1"/>
+  <rect x="396" y="287" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="407" y="295" font-family="Consolas, monospace" font-size="11" fill="#1E293B">flightNumber: String</text>
+  <rect x="396" y="303" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="407" y="311" font-family="Consolas, monospace" font-size="11" fill="#1E293B">origin, destination: String</text>
+  <rect x="396" y="319" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="407" y="327" font-family="Consolas, monospace" font-size="11" fill="#1E293B">departure: LocalDateTime</text>
+  <rect x="396" y="335" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="407" y="343" font-family="Consolas, monospace" font-size="11" fill="#1E293B">basePrice: double</text>
+  <rect x="396" y="351" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="407" y="359" font-family="Consolas, monospace" font-size="11" fill="#1E293B">seats: Seat[]</text>
+  <rect x="396" y="367" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="407" y="375" font-family="Consolas, monospace" font-size="11" fill="#1E293B">aircraft: Aircraft</text>
+  <line x1="388" y1="386" x2="658" y2="386" stroke="#334155" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="399" cy="397" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="407" y="401" font-family="Consolas, monospace" font-size="11" fill="#0F172A" font-style="italic">calculatePrice(s: Seat): double</text>
+  <circle cx="399" cy="413" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="407" y="417" font-family="Consolas, monospace" font-size="11" fill="#0F172A">findSeat(seatNo: String): Seat</text>
+  <circle cx="399" cy="429" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="407" y="433" font-family="Consolas, monospace" font-size="11" fill="#0F172A">getAvailableSeatCount(): int</text>
+  <circle cx="399" cy="445" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="407" y="449" font-family="Consolas, monospace" font-size="11" fill="#0F172A">compareTo(other: Flight): int</text>
+  <circle cx="399" cy="461" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="407" y="465" font-family="Consolas, monospace" font-size="11" fill="#0F172A">displayInfo(): void</text>
+  <rect x="46" y="522" width="256" height="84" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="61" cy="537" r="9" fill="#77C377" stroke="#1e293b" stroke-width="1"/>
+  <text x="61" y="541" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">C</text>
+  <text x="76" y="541" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#0F172A">DomesticFlight</text>
+  <line x1="46" y1="552" x2="302" y2="552" stroke="#334155" stroke-width="1"/>
+  <rect x="54" y="559" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="65" y="567" font-family="Consolas, monospace" font-size="11" fill="#1E293B">domesticTax: double</text>
+  <line x1="46" y1="578" x2="302" y2="578" stroke="#334155" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="57" cy="589" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="65" y="593" font-family="Consolas, monospace" font-size="11" fill="#0F172A">calculatePrice(s: Seat): double</text>
+  <rect x="320" y="522" width="256" height="100" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="335" cy="537" r="9" fill="#77C377" stroke="#1e293b" stroke-width="1"/>
+  <text x="335" y="541" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">C</text>
+  <text x="350" y="541" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#0F172A">InternationalFlight</text>
+  <line x1="320" y1="552" x2="576" y2="552" stroke="#334155" stroke-width="1"/>
+  <rect x="328" y="559" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="339" y="567" font-family="Consolas, monospace" font-size="11" fill="#1E293B">visaRequired: boolean</text>
+  <rect x="328" y="575" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="339" y="583" font-family="Consolas, monospace" font-size="11" fill="#1E293B">customsFee: double</text>
+  <line x1="320" y1="594" x2="576" y2="594" stroke="#334155" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="331" cy="605" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="339" y="609" font-family="Consolas, monospace" font-size="11" fill="#0F172A">calculatePrice(s: Seat): double</text>
+  <rect x="594" y="522" width="256" height="100" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="609" cy="537" r="9" fill="#77C377" stroke="#1e293b" stroke-width="1"/>
+  <text x="609" y="541" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">C</text>
+  <text x="624" y="541" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#0F172A">CharterFlight</text>
+  <line x1="594" y1="552" x2="850" y2="552" stroke="#334155" stroke-width="1"/>
+  <rect x="602" y="559" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="613" y="567" font-family="Consolas, monospace" font-size="11" fill="#1E293B">clientName: String</text>
+  <rect x="602" y="575" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="613" y="583" font-family="Consolas, monospace" font-size="11" fill="#1E293B">charterFee: double</text>
+  <line x1="594" y1="594" x2="850" y2="594" stroke="#334155" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="605" cy="605" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="613" y="609" font-family="Consolas, monospace" font-size="11" fill="#0F172A">calculatePrice(s: Seat): double</text>
+  <rect x="301" y="666" width="250" height="148" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="316" cy="681" r="9" fill="#4DA6FF" stroke="#1e293b" stroke-width="1"/>
+  <text x="316" y="685" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">A</text>
+  <text x="331" y="685" font-family="Segoe UI, Arial" font-size="13" font-weight="700" font-style="italic" fill="#0F172A">Seat</text>
+  <line x1="301" y1="696" x2="551" y2="696" stroke="#334155" stroke-width="1"/>
+  <rect x="309" y="703" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="320" y="711" font-family="Consolas, monospace" font-size="11" fill="#1E293B">seatNumber: String</text>
+  <rect x="309" y="719" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="320" y="727" font-family="Consolas, monospace" font-size="11" fill="#1E293B">booked: boolean</text>
+  <line x1="301" y1="738" x2="551" y2="738" stroke="#334155" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="312" cy="749" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="320" y="753" font-family="Consolas, monospace" font-size="11" fill="#0F172A" font-style="italic">getPriceMultiplier(): double</text>
+  <circle cx="312" cy="765" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="320" y="769" font-family="Consolas, monospace" font-size="11" fill="#0F172A" font-style="italic">getSeatClass(): String</text>
+  <circle cx="312" cy="781" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="320" y="785" font-family="Consolas, monospace" font-size="11" fill="#0F172A">book(): void</text>
+  <circle cx="312" cy="797" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="320" y="801" font-family="Consolas, monospace" font-size="11" fill="#0F172A">release(): void</text>
+  <rect x="52" y="858" width="236" height="82" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="67" cy="873" r="9" fill="#77C377" stroke="#1e293b" stroke-width="1"/>
+  <text x="67" y="877" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">C</text>
+  <text x="82" y="877" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#0F172A">EconomySeat</text>
+  <line x1="52" y1="888" x2="288" y2="888" stroke="#334155" stroke-width="1"/>
+  <line x1="52" y1="896" x2="288" y2="896" stroke="#334155" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="63" cy="907" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="71" y="911" font-family="Consolas, monospace" font-size="11" fill="#0F172A">getPriceMultiplier(): double</text>
+  <circle cx="63" cy="923" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="71" y="927" font-family="Consolas, monospace" font-size="11" fill="#0F172A">getSeatClass(): String</text>
+  <rect x="308" y="858" width="236" height="100" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="323" cy="873" r="9" fill="#77C377" stroke="#1e293b" stroke-width="1"/>
+  <text x="323" y="877" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">C</text>
+  <text x="338" y="877" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#0F172A">BusinessSeat</text>
+  <line x1="308" y1="888" x2="544" y2="888" stroke="#334155" stroke-width="1"/>
+  <rect x="316" y="895" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="327" y="903" font-family="Consolas, monospace" font-size="11" fill="#1E293B">loungeAccess: boolean</text>
+  <line x1="308" y1="914" x2="544" y2="914" stroke="#334155" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="319" cy="925" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="327" y="929" font-family="Consolas, monospace" font-size="11" fill="#0F172A">getPriceMultiplier(): double</text>
+  <circle cx="319" cy="941" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="327" y="945" font-family="Consolas, monospace" font-size="11" fill="#0F172A">getSeatClass(): String</text>
+  <rect x="564" y="858" width="236" height="100" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="579" cy="873" r="9" fill="#77C377" stroke="#1e293b" stroke-width="1"/>
+  <text x="579" y="877" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">C</text>
+  <text x="594" y="877" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#0F172A">FirstClassSeat</text>
+  <line x1="564" y1="888" x2="800" y2="888" stroke="#334155" stroke-width="1"/>
+  <rect x="572" y="895" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="583" y="903" font-family="Consolas, monospace" font-size="11" fill="#1E293B">privateSuite: boolean</text>
+  <line x1="564" y1="914" x2="800" y2="914" stroke="#334155" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="575" cy="925" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="583" y="929" font-family="Consolas, monospace" font-size="11" fill="#0F172A">getPriceMultiplier(): double</text>
+  <circle cx="575" cy="941" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="583" y="945" font-family="Consolas, monospace" font-size="11" fill="#0F172A">getSeatClass(): String</text>
+  <rect x="1000" y="156" width="370" height="244" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="1015" cy="171" r="9" fill="#77C377" stroke="#1e293b" stroke-width="1"/>
+  <text x="1015" y="175" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">C</text>
+  <text x="1030" y="175" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#0F172A">ReservationSystem</text>
+  <line x1="1000" y1="186" x2="1370" y2="186" stroke="#334155" stroke-width="1"/>
+  <rect x="1008" y="193" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="1019" y="201" font-family="Consolas, monospace" font-size="11" fill="#1E293B">airlines: Airline[]</text>
+  <rect x="1008" y="209" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="1019" y="217" font-family="Consolas, monospace" font-size="11" fill="#1E293B">flights: Flight[]</text>
+  <rect x="1008" y="225" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="1019" y="233" font-family="Consolas, monospace" font-size="11" fill="#1E293B">passengers: Passenger[]</text>
+  <rect x="1008" y="241" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="1019" y="249" font-family="Consolas, monospace" font-size="11" fill="#1E293B">agents: Agent[]</text>
+  <rect x="1008" y="257" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="1019" y="265" font-family="Consolas, monospace" font-size="11" fill="#1E293B">bookings: Booking[]</text>
+  <line x1="1000" y1="276" x2="1370" y2="276" stroke="#334155" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="1011" cy="287" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="1019" y="291" font-family="Consolas, monospace" font-size="11" fill="#0F172A">addAirline / addFlight / addPassenger / addAgent</text>
+  <circle cx="1011" cy="303" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="1019" y="307" font-family="Consolas, monospace" font-size="11" fill="#0F172A">findFlightByNumber(no: String): Flight</text>
+  <circle cx="1011" cy="319" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="1019" y="323" font-family="Consolas, monospace" font-size="11" fill="#0F172A">searchFlights(from, to: String): Flight[]</text>
+  <circle cx="1011" cy="335" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="1019" y="339" font-family="Consolas, monospace" font-size="11" fill="#0F172A">sortFlights(): void</text>
+  <circle cx="1011" cy="351" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="1019" y="355" font-family="Consolas, monospace" font-size="11" fill="#0F172A">bookFlight(p, f, s): Booking</text>
+  <circle cx="1011" cy="367" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="1019" y="371" font-family="Consolas, monospace" font-size="11" fill="#0F172A">payBooking(id: int, pay: Payment): void</text>
+  <circle cx="1011" cy="383" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="1019" y="387" font-family="Consolas, monospace" font-size="11" fill="#0F172A">cancelBooking(id: int): void</text>
+  <rect x="1000" y="456" width="377" height="66" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="1015" cy="471" r="9" fill="#77C377" stroke="#1e293b" stroke-width="1"/>
+  <text x="1015" y="475" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">C</text>
+  <text x="1030" y="475" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#0F172A">SortUtil</text>
+  <line x1="1000" y1="486" x2="1377" y2="486" stroke="#334155" stroke-width="1"/>
+  <line x1="1000" y1="494" x2="1377" y2="494" stroke="#334155" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="1011" cy="505" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="1019" y="509" font-family="Consolas, monospace" font-size="11" fill="#0F172A" text-decoration="underline">&lt;E extends Comparable&lt;E&gt;&gt; sort(list: E[]): void</text>
+  <rect x="1000" y="556" width="209" height="212" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="1015" cy="571" r="9" fill="#77C377" stroke="#1e293b" stroke-width="1"/>
+  <text x="1015" y="575" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">C</text>
+  <text x="1030" y="575" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#0F172A">Booking</text>
+  <line x1="1000" y1="586" x2="1209" y2="586" stroke="#334155" stroke-width="1"/>
+  <rect x="1008" y="593" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="1019" y="601" font-family="Consolas, monospace" font-size="11" fill="#1E293B" text-decoration="underline">nextId: int</text>
+  <rect x="1008" y="609" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="1019" y="617" font-family="Consolas, monospace" font-size="11" fill="#1E293B">bookingId: int</text>
+  <rect x="1008" y="625" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="1019" y="633" font-family="Consolas, monospace" font-size="11" fill="#1E293B">status: String</text>
+  <rect x="1008" y="641" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="1019" y="649" font-family="Consolas, monospace" font-size="11" fill="#1E293B">passenger: Passenger</text>
+  <rect x="1008" y="657" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="1019" y="665" font-family="Consolas, monospace" font-size="11" fill="#1E293B">flight: Flight</text>
+  <rect x="1008" y="673" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="1019" y="681" font-family="Consolas, monospace" font-size="11" fill="#1E293B">seat: Seat</text>
+  <rect x="1008" y="689" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="1019" y="697" font-family="Consolas, monospace" font-size="11" fill="#1E293B">payment: Payment</text>
+  <line x1="1000" y1="708" x2="1209" y2="708" stroke="#334155" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="1011" cy="719" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="1019" y="723" font-family="Consolas, monospace" font-size="11" fill="#0F172A">cancel(): void</text>
+  <circle cx="1011" cy="735" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="1019" y="739" font-family="Consolas, monospace" font-size="11" fill="#0F172A">calculateTotal(): double</text>
+  <circle cx="1011" cy="751" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="1019" y="755" font-family="Consolas, monospace" font-size="11" fill="#0F172A">displayInfo(): void</text>
+  <rect x="1612" y="538" width="223" height="132" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="1627" cy="553" r="9" fill="#4DA6FF" stroke="#1e293b" stroke-width="1"/>
+  <text x="1627" y="557" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">A</text>
+  <text x="1642" y="557" font-family="Segoe UI, Arial" font-size="13" font-weight="700" font-style="italic" fill="#0F172A">Person</text>
+  <line x1="1612" y1="568" x2="1835" y2="568" stroke="#334155" stroke-width="1"/>
+  <rect x="1620" y="575" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="1631" y="583" font-family="Consolas, monospace" font-size="11" fill="#1E293B" text-decoration="underline">nextId: int</text>
+  <rect x="1620" y="591" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="1631" y="599" font-family="Consolas, monospace" font-size="11" fill="#1E293B">id: int</text>
+  <rect x="1620" y="607" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="1631" y="615" font-family="Consolas, monospace" font-size="11" fill="#1E293B">name, email, phone: String</text>
+  <line x1="1612" y1="626" x2="1835" y2="626" stroke="#334155" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="1623" cy="637" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="1631" y="641" font-family="Consolas, monospace" font-size="11" fill="#0F172A" font-style="italic">getRole(): String</text>
+  <circle cx="1623" cy="653" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="1631" y="657" font-family="Consolas, monospace" font-size="11" fill="#0F172A">displayInfo(): void</text>
+  <rect x="1505" y="714" width="236" height="132" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="1520" cy="729" r="9" fill="#77C377" stroke="#1e293b" stroke-width="1"/>
+  <text x="1520" y="733" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">C</text>
+  <text x="1535" y="733" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#0F172A">Passenger</text>
+  <line x1="1505" y1="744" x2="1741" y2="744" stroke="#334155" stroke-width="1"/>
+  <rect x="1513" y="751" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="1524" y="759" font-family="Consolas, monospace" font-size="11" fill="#1E293B">passportNumber: String</text>
+  <rect x="1513" y="767" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="1524" y="775" font-family="Consolas, monospace" font-size="11" fill="#1E293B">nationality: String</text>
+  <rect x="1513" y="783" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="1524" y="791" font-family="Consolas, monospace" font-size="11" fill="#1E293B">bookings: Booking[]</text>
+  <line x1="1505" y1="802" x2="1741" y2="802" stroke="#334155" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="1516" cy="813" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="1524" y="817" font-family="Consolas, monospace" font-size="11" fill="#0F172A">getRole(): String</text>
+  <circle cx="1516" cy="829" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="1524" y="833" font-family="Consolas, monospace" font-size="11" fill="#0F172A">addBooking(b: Booking): void</text>
+  <rect x="1759" y="714" width="183" height="84" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="1774" cy="729" r="9" fill="#77C377" stroke="#1e293b" stroke-width="1"/>
+  <text x="1774" y="733" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">C</text>
+  <text x="1789" y="733" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#0F172A">Agent</text>
+  <line x1="1759" y1="744" x2="1942" y2="744" stroke="#334155" stroke-width="1"/>
+  <rect x="1767" y="751" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="1778" y="759" font-family="Consolas, monospace" font-size="11" fill="#1E293B">employeeCode: String</text>
+  <line x1="1759" y1="770" x2="1942" y2="770" stroke="#334155" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="1770" cy="781" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="1778" y="785" font-family="Consolas, monospace" font-size="11" fill="#0F172A">getRole(): String</text>
+  <rect x="2130" y="534" width="290" height="82" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="2145" cy="549" r="9" fill="#9B6DD7" stroke="#1e293b" stroke-width="1"/>
+  <text x="2145" y="553" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">I</text>
+  <text x="2160" y="553" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#0F172A">Payable</text>
+  <line x1="2130" y1="564" x2="2420" y2="564" stroke="#334155" stroke-width="1"/>
+  <line x1="2130" y1="572" x2="2420" y2="572" stroke="#334155" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="2141" cy="583" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="2149" y="587" font-family="Consolas, monospace" font-size="11" fill="#0F172A">processPayment(amt: double): boolean</text>
+  <circle cx="2141" cy="599" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="2149" y="603" font-family="Consolas, monospace" font-size="11" fill="#0F172A">refund(): boolean</text>
+  <rect x="2124" y="652" width="303" height="164" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="2139" cy="667" r="9" fill="#4DA6FF" stroke="#1e293b" stroke-width="1"/>
+  <text x="2139" y="671" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">A</text>
+  <text x="2154" y="671" font-family="Segoe UI, Arial" font-size="13" font-weight="700" font-style="italic" fill="#0F172A">Payment</text>
+  <line x1="2124" y1="682" x2="2427" y2="682" stroke="#334155" stroke-width="1"/>
+  <rect x="2132" y="689" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="2143" y="697" font-family="Consolas, monospace" font-size="11" fill="#1E293B" text-decoration="underline">nextId: int</text>
+  <rect x="2132" y="705" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="2143" y="713" font-family="Consolas, monospace" font-size="11" fill="#1E293B">paymentId: int</text>
+  <rect x="2132" y="721" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="2143" y="729" font-family="Consolas, monospace" font-size="11" fill="#1E293B">amount: double</text>
+  <rect x="2132" y="737" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="2143" y="745" font-family="Consolas, monospace" font-size="11" fill="#1E293B">paid, refunded: boolean</text>
+  <line x1="2124" y1="756" x2="2427" y2="756" stroke="#334155" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="2135" cy="767" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="2143" y="771" font-family="Consolas, monospace" font-size="11" fill="#0F172A" font-style="italic">processPayment(amt: double): boolean</text>
+  <circle cx="2135" cy="783" r="3.2" fill="#F59E0B" stroke="#14532D" stroke-width="0.7"/>
+  <text x="2143" y="787" font-family="Consolas, monospace" font-size="11" fill="#0F172A">markPaid(amt: double): void</text>
+  <circle cx="2135" cy="799" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="2143" y="803" font-family="Consolas, monospace" font-size="11" fill="#0F172A">refund(): boolean</text>
+  <rect x="1976" y="860" width="290" height="100" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="1991" cy="875" r="9" fill="#77C377" stroke="#1e293b" stroke-width="1"/>
+  <text x="1991" y="879" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">C</text>
+  <text x="2006" y="879" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#0F172A">CreditCardPayment</text>
+  <line x1="1976" y1="890" x2="2266" y2="890" stroke="#334155" stroke-width="1"/>
+  <rect x="1984" y="897" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="1995" y="905" font-family="Consolas, monospace" font-size="11" fill="#1E293B">cardNumber: String</text>
+  <rect x="1984" y="913" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="1995" y="921" font-family="Consolas, monospace" font-size="11" fill="#1E293B">holderName: String</text>
+  <line x1="1976" y1="932" x2="2266" y2="932" stroke="#334155" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="1987" cy="943" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="1995" y="947" font-family="Consolas, monospace" font-size="11" fill="#0F172A">processPayment(amt: double): boolean</text>
+  <rect x="2284" y="860" width="290" height="100" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="2299" cy="875" r="9" fill="#77C377" stroke="#1e293b" stroke-width="1"/>
+  <text x="2299" y="879" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">C</text>
+  <text x="2314" y="879" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#0F172A">CashPayment</text>
+  <line x1="2284" y1="890" x2="2574" y2="890" stroke="#334155" stroke-width="1"/>
+  <rect x="2292" y="897" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="2303" y="905" font-family="Consolas, monospace" font-size="11" fill="#1E293B">amountTendered: double</text>
+  <line x1="2284" y1="916" x2="2574" y2="916" stroke="#334155" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="2295" cy="927" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="2303" y="931" font-family="Consolas, monospace" font-size="11" fill="#0F172A">processPayment(amt: double): boolean</text>
+  <circle cx="2295" cy="943" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="2303" y="947" font-family="Consolas, monospace" font-size="11" fill="#0F172A">getChange(): double</text>
+  <rect x="1867" y="156" width="209" height="66" rx="4" fill="#F1F5F9" stroke="#64748B" stroke-width="1.4"/>
+  <circle cx="1882" cy="171" r="9" fill="#77C377" stroke="#1e293b" stroke-width="1"/>
+  <text x="1882" y="175" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">C</text>
+  <text x="1897" y="175" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#0F172A">Exception (java.lang)</text>
+  <line x1="1867" y1="186" x2="2076" y2="186" stroke="#64748B" stroke-width="1"/>
+  <line x1="1867" y1="194" x2="2076" y2="194" stroke="#64748B" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="1878" cy="205" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="1886" y="209" font-family="Consolas, monospace" font-size="11" fill="#0F172A">getMessage(): String</text>
+  <rect x="1850" y="264" width="243" height="66" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="1865" cy="279" r="9" fill="#77C377" stroke="#1e293b" stroke-width="1"/>
+  <text x="1865" y="283" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">C</text>
+  <text x="1880" y="283" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#0F172A">AirlineException</text>
+  <line x1="1850" y1="294" x2="2093" y2="294" stroke="#334155" stroke-width="1"/>
+  <line x1="1850" y1="302" x2="2093" y2="302" stroke="#334155" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="1861" cy="313" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="1869" y="317" font-family="Consolas, monospace" font-size="11" fill="#0F172A">AirlineException(msg: String)</text>
+  <rect x="1505" y="378" width="223" height="46" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="1520" cy="393" r="9" fill="#77C377" stroke="#1e293b" stroke-width="1"/>
+  <text x="1520" y="397" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">C</text>
+  <text x="1535" y="397" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#0F172A">FlightNotFoundException</text>
+  <line x1="1505" y1="408" x2="1728" y2="408" stroke="#334155" stroke-width="1"/>
+  <line x1="1505" y1="416" x2="1728" y2="416" stroke="#334155" stroke-width="0.9" stroke-opacity="0.6"/>
+  <rect x="1742" y="378" width="229" height="46" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="1757" cy="393" r="9" fill="#77C377" stroke="#1e293b" stroke-width="1"/>
+  <text x="1757" y="397" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">C</text>
+  <text x="1772" y="397" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#0F172A">SeatUnavailableException</text>
+  <line x1="1742" y1="408" x2="1971" y2="408" stroke="#334155" stroke-width="1"/>
+  <line x1="1742" y1="416" x2="1971" y2="416" stroke="#334155" stroke-width="0.9" stroke-opacity="0.6"/>
+  <rect x="1985" y="378" width="223" height="46" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="2000" cy="393" r="9" fill="#77C377" stroke="#1e293b" stroke-width="1"/>
+  <text x="2000" y="397" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">C</text>
+  <text x="2015" y="397" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#0F172A">InvalidBookingException</text>
+  <line x1="1985" y1="408" x2="2208" y2="408" stroke="#334155" stroke-width="1"/>
+  <line x1="1985" y1="416" x2="2208" y2="416" stroke="#334155" stroke-width="0.9" stroke-opacity="0.6"/>
+  <rect x="2222" y="378" width="216" height="46" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="2237" cy="393" r="9" fill="#77C377" stroke="#1e293b" stroke-width="1"/>
+  <text x="2237" y="397" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">C</text>
+  <text x="2252" y="397" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#0F172A">PaymentFailedException</text>
+  <line x1="2222" y1="408" x2="2438" y2="408" stroke="#334155" stroke-width="1"/>
+  <line x1="2222" y1="416" x2="2438" y2="416" stroke="#334155" stroke-width="0.9" stroke-opacity="0.6"/>
+  <rect x="126" y="1074" width="229" height="66" rx="4" fill="#F1F5F9" stroke="#64748B" stroke-width="1.4"/>
+  <circle cx="141" cy="1089" r="9" fill="#4DA6FF" stroke="#1e293b" stroke-width="1"/>
+  <text x="141" y="1093" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">A</text>
+  <text x="156" y="1093" font-family="Segoe UI, Arial" font-size="13" font-weight="700" font-style="italic" fill="#0F172A">Application (JavaFX)</text>
+  <line x1="126" y1="1104" x2="355" y2="1104" stroke="#64748B" stroke-width="1"/>
+  <line x1="126" y1="1112" x2="355" y2="1112" stroke="#64748B" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="137" cy="1123" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="145" y="1127" font-family="Consolas, monospace" font-size="11" fill="#0F172A" font-style="italic">start(stage: Stage): void</text>
+  <rect x="48" y="1180" width="384" height="148" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="63" cy="1195" r="9" fill="#77C377" stroke="#1e293b" stroke-width="1"/>
+  <text x="63" y="1199" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">C</text>
+  <text x="78" y="1199" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#0F172A">AirlineApp</text>
+  <line x1="48" y1="1210" x2="432" y2="1210" stroke="#334155" stroke-width="1"/>
+  <rect x="56" y="1217" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="67" y="1225" font-family="Consolas, monospace" font-size="11" fill="#1E293B">system: ReservationSystem</text>
+  <rect x="56" y="1233" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="67" y="1241" font-family="Consolas, monospace" font-size="11" fill="#1E293B">root: BorderPane</text>
+  <rect x="56" y="1249" width="6" height="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1"/>
+  <text x="67" y="1257" font-family="Consolas, monospace" font-size="11" fill="#1E293B">flightsPage, bookingPage, paymentPage, managePage</text>
+  <line x1="48" y1="1268" x2="432" y2="1268" stroke="#334155" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="59" cy="1279" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="67" y="1283" font-family="Consolas, monospace" font-size="11" fill="#0F172A">start(stage: Stage): void</text>
+  <circle cx="59" cy="1295" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="67" y="1299" font-family="Consolas, monospace" font-size="11" fill="#0F172A">showFlightsPage() / showBookingPage()</text>
+  <circle cx="59" cy="1311" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="67" y="1315" font-family="Consolas, monospace" font-size="11" fill="#0F172A">showPaymentPage(bookingId: int) / showManagePage()</text>
+  <rect x="500" y="1213" width="310" height="82" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="515" cy="1228" r="9" fill="#77C377" stroke="#1e293b" stroke-width="1"/>
+  <text x="515" y="1232" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">C</text>
+  <text x="530" y="1232" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#0F172A">FlightsPage (VBox)</text>
+  <line x1="500" y1="1243" x2="810" y2="1243" stroke="#334155" stroke-width="1"/>
+  <line x1="500" y1="1251" x2="810" y2="1251" stroke="#334155" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="511" cy="1262" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="519" y="1266" font-family="Consolas, monospace" font-size="11" fill="#0F172A">showFlights(list: Flight[]): void</text>
+  <circle cx="511" cy="1278" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="519" y="1282" font-family="Consolas, monospace" font-size="11" fill="#0F172A">Search / Find / Sort / ShowAll handlers</text>
+  <rect x="832" y="1213" width="343" height="82" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="847" cy="1228" r="9" fill="#77C377" stroke="#1e293b" stroke-width="1"/>
+  <text x="847" y="1232" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">C</text>
+  <text x="862" y="1232" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#0F172A">BookingPage (GridPane)</text>
+  <line x1="832" y1="1243" x2="1175" y2="1243" stroke="#334155" stroke-width="1"/>
+  <line x1="832" y1="1251" x2="1175" y2="1251" stroke="#334155" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="843" cy="1262" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="851" y="1266" font-family="Consolas, monospace" font-size="11" fill="#0F172A">refreshBookings(): void</text>
+  <circle cx="843" cy="1278" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="851" y="1282" font-family="Consolas, monospace" font-size="11" fill="#0F172A">BookHandler (-&gt; PaymentPage) / CancelHandler</text>
+  <rect x="1197" y="1213" width="310" height="82" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="1212" cy="1228" r="9" fill="#77C377" stroke="#1e293b" stroke-width="1"/>
+  <text x="1212" y="1232" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">C</text>
+  <text x="1227" y="1232" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#0F172A">PaymentPage (GridPane)</text>
+  <line x1="1197" y1="1243" x2="1507" y2="1243" stroke="#334155" stroke-width="1"/>
+  <line x1="1197" y1="1251" x2="1507" y2="1251" stroke="#334155" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="1208" cy="1262" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="1216" y="1266" font-family="Consolas, monospace" font-size="11" fill="#0F172A">loadBooking(id: int): void</text>
+  <circle cx="1208" cy="1278" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="1216" y="1282" font-family="Consolas, monospace" font-size="11" fill="#0F172A">LoadHandler / PayHandler (Card or Cash)</text>
+  <rect x="1529" y="1213" width="330" height="82" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="1544" cy="1228" r="9" fill="#77C377" stroke="#1e293b" stroke-width="1"/>
+  <text x="1544" y="1232" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#FFFFFF">C</text>
+  <text x="1559" y="1232" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#0F172A">ManagePage (GridPane)</text>
+  <line x1="1529" y1="1243" x2="1859" y2="1243" stroke="#334155" stroke-width="1"/>
+  <line x1="1529" y1="1251" x2="1859" y2="1251" stroke="#334155" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="1540" cy="1262" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="1548" y="1266" font-family="Consolas, monospace" font-size="11" fill="#0F172A">refreshSummary(): void</text>
+  <circle cx="1540" cy="1278" r="3.2" fill="#22C55E" stroke="#14532D" stroke-width="0.7"/>
+  <text x="1548" y="1282" font-family="Consolas, monospace" font-size="11" fill="#0F172A">AddFlight / AddAirline / AddAgent handlers</text>
+</g>
+
+<rect x="26" y="1388" width="2572" height="56" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="44" y="1412" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#1F2A44">Legend:</text>
+<circle cx="116" cy="1408" r="8" fill="#77C377" stroke="#1e293b"/><text x="116" y="1412" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">C</text><text x="130" y="1412" font-family="Segoe UI, Arial" font-size="12" fill="#1e293b">Class</text>
+<circle cx="184" cy="1408" r="8" fill="#4DA6FF" stroke="#1e293b"/><text x="184" y="1412" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">A</text><text x="198" y="1412" font-family="Segoe UI, Arial" font-size="12" fill="#1e293b">Abstract Class</text>
+<circle cx="304" cy="1408" r="8" fill="#9B6DD7" stroke="#1e293b"/><text x="304" y="1412" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">I</text><text x="318" y="1412" font-family="Segoe UI, Arial" font-size="12" fill="#1e293b">Interface</text>
+<line x1="400" y1="1408" x2="440" y2="1408" stroke="#1e293b" stroke-width="1.6" marker-end="url(#inherit)"/><text x="448" y="1412" font-family="Segoe UI, Arial" font-size="12" fill="#1e293b">extends</text>
+<line x1="516" y1="1408" x2="556" y2="1408" stroke="#1e293b" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#inherit)"/><text x="564" y="1412" font-family="Segoe UI, Arial" font-size="12" fill="#1e293b">implements</text>
+<line x1="651" y1="1408" x2="691" y2="1408" stroke="#1e293b" stroke-width="1.6" marker-start="url(#comp)" marker-end="url(#assoc)"/><text x="699" y="1412" font-family="Segoe UI, Arial" font-size="12" fill="#1e293b">Composition</text>
+<line x1="791" y1="1408" x2="831" y2="1408" stroke="#1e293b" stroke-width="1.6" marker-start="url(#agg)" marker-end="url(#assoc)"/><text x="839" y="1412" font-family="Segoe UI, Arial" font-size="12" fill="#1e293b">Aggregation</text>
+<line x1="931" y1="1408" x2="971" y2="1408" stroke="#1e293b" stroke-width="1.6" marker-end="url(#assoc)"/><text x="979" y="1412" font-family="Segoe UI, Arial" font-size="12" fill="#1e293b">Association</text>
+<line x1="1061" y1="1408" x2="1101" y2="1408" stroke="#1e293b" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#assoc)"/><text x="1109" y="1412" font-family="Segoe UI, Arial" font-size="12" fill="#1e293b">uses / throws</text>
+<text x="44" y="1434" font-family="Segoe UI, Arial" font-size="11.5" fill="#475569">Red square = private field  •  Green dot = public method  •  Yellow dot = protected method  •  Italic = abstract  •  Underline = static  •  Bold sorted entity: Flight (via SortUtil.sort &amp; Comparable&lt;Flight&gt;)</text>
+</svg>
