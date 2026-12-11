@@ -1,0 +1,211 @@
+/* style.css - Multi-page Airline Reservation System theme */
+
+.root {
+    -fx-background-color: #F4F6FA;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 13px;
+}
+
+/* ---------- header & top navigation bar ---------- */
+.header {
+    -fx-background-color: #1F2A44;
+    -fx-padding: 12 20 12 20;
+    -fx-alignment: center-left;
+}
+.app-title {
+    -fx-text-fill: white;
+    -fx-font-size: 19px;
+    -fx-font-weight: bold;
+}
+.nav-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #C7D4EA;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 8 14 8 14;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+.nav-button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.12);
+    -fx-text-fill: white;
+}
+.nav-button-active {
+    -fx-background-color: #2E86DE;
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 8 14 8 14;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+.content {
+    -fx-padding: 16;
+}
+
+/* ---------- cards ---------- */
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-border-color: #E1E6F0;
+    -fx-border-radius: 10;
+    -fx-padding: 16;
+}
+.sub-card {
+    -fx-background-color: #F8FAFD;
+    -fx-background-radius: 8;
+    -fx-border-color: #E1E6F0;
+    -fx-border-radius: 8;
+    -fx-padding: 12;
+}
+.card-title {
+    -fx-text-fill: #1F2A44;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+.section-title {
+    -fx-text-fill: #1F2A44;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+.field-label {
+    -fx-text-fill: #5B6B85;
+    -fx-font-weight: bold;
+}
+.note {
+    -fx-text-fill: #5B6B85;
+    -fx-font-size: 12px;
+}
+.total-price {
+    -fx-text-fill: #1F2A44;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+/* ---------- KPI stat badges ---------- */
+.stat-card {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-border-color: #E1E6F0;
+    -fx-border-radius: 8;
+    -fx-padding: 10 16 10 16;
+}
+.stat-value {
+    -fx-text-fill: #1F2A44;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+.stat-label {
+    -fx-text-fill: #5B6B85;
+    -fx-font-size: 11.5px;
+}
+
+/* ---------- inputs ---------- */
+.text-field, .combo-box {
+    -fx-background-color: white;
+    -fx-background-radius: 6;
+    -fx-border-color: #CBD3E3;
+    -fx-border-radius: 6;
+    -fx-padding: 5 8 5 8;
+    -fx-text-fill: #1F2A44;
+}
+.text-field:focused, .combo-box:focused {
+    -fx-border-color: #2E86DE;
+}
+
+/* ---------- monospace data displays ---------- */
+.flight-text {
+    -fx-font-family: "Consolas", "Courier New", monospace;
+    -fx-font-size: 12.5px;
+    -fx-text-fill: #1F2A44;
+    -fx-background-color: #F8FAFD;
+    -fx-background-radius: 6;
+    -fx-border-color: #E1E6F0;
+    -fx-border-radius: 6;
+}
+.flight-text .content {
+    -fx-background-color: #F8FAFD;
+    -fx-background-radius: 6;
+}
+
+/* ---------- buttons ---------- */
+.button {
+    -fx-background-radius: 6;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 8 15 8 15;
+    -fx-cursor: hand;
+}
+.button-blue  { -fx-background-color: #2E86DE; }
+.button-blue:hover  { -fx-background-color: #2474C2; }
+.button-green { -fx-background-color: #27AE60; }
+.button-green:hover { -fx-background-color: #1F9150; }
+.button-red   { -fx-background-color: #E74C3C; }
+.button-red:hover   { -fx-background-color: #CF3B2B; }
+.button-amber { -fx-background-color: #D97706; }
+.button-amber:hover { -fx-background-color: #B45309; }
+.button-soft  { -fx-background-color: #E8EEF8; -fx-text-fill: #1F2A44; }
+.button-soft:hover  { -fx-background-color: #D8E2F3; }
+
+/* ---------- interactive seat map buttons ---------- */
+.seat-first {
+    -fx-background-color: #FEF3C7;
+    -fx-border-color: #D97706;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-text-fill: #92400E;
+    -fx-font-weight: bold;
+    -fx-padding: 6 10 6 10;
+}
+.seat-first:hover { -fx-background-color: #FDE68A; }
+
+.seat-business {
+    -fx-background-color: #DBEAFE;
+    -fx-border-color: #2563EB;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-text-fill: #1E40AF;
+    -fx-font-weight: bold;
+    -fx-padding: 6 10 6 10;
+}
+.seat-business:hover { -fx-background-color: #BFDBFE; }
+
+.seat-economy {
+    -fx-background-color: #D1FAE5;
+    -fx-border-color: #059669;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-text-fill: #065F46;
+    -fx-font-weight: bold;
+    -fx-padding: 6 10 6 10;
+}
+.seat-economy:hover { -fx-background-color: #A7F3D0; }
+
+.seat-booked {
+    -fx-background-color: #FEE2E2;
+    -fx-border-color: #DC2626;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-text-fill: #991B1B;
+    -fx-opacity: 0.75;
+    -fx-padding: 6 10 6 10;
+}
+
+/* ---------- status messages ---------- */
+.message-ok {
+    -fx-background-color: #E6F6EC;
+    -fx-background-radius: 6;
+    -fx-border-color: #A9DDBB;
+    -fx-border-radius: 6;
+    -fx-text-fill: #14603A;
+    -fx-padding: 9 11 9 11;
+}
+.message-error {
+    -fx-background-color: #FDECEA;
+    -fx-background-radius: 6;
+    -fx-border-color: #F3B8B1;
+    -fx-border-radius: 6;
+    -fx-text-fill: #8E2A1F;
+    -fx-padding: 9 11 9 11;
+}
